@@ -1,0 +1,6 @@
+.onexus-turnstile { margin: 12px 0; clear: both; }
+/* The WordPress login box is narrower than the 300px widget. */
+#loginform .onexus-turnstile,
+#registerform .onexus-turnstile,
+#lostpasswordform .onexus-turnstile { margin: 0 0 16px -14px; }
+.onexus-hp { position: absolute; left: -9999px; height: 0; overflow: hidden; }

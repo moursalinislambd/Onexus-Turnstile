@@ -1,0 +1,438 @@
+# Copyright (C) 2026 Moursalin Islam (OnexusDev)
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-24T19:08:25+00:00\n"
+"Project-Id-Version: Onexus Turnstile 3.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/onexus-turnstile-security\n"
+"X-Domain: onexus-turnstile\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: onexus-turnstile-security.php:3
+msgid "Onexus Turnstile"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: onexus-turnstile-security.php:4
+msgid "https://github.com/moursalinislambd/Onexus-Turnstile/"
+msgstr ""
+
+#. Description of the plugin
+#: onexus-turnstile-security.php:5
+msgid "Cloudflare Turnstile protection and login security for WordPress and popular form plugins."
+msgstr ""
+
+#. Author of the plugin
+#: onexus-turnstile-security.php:9
+msgid "Moursalin Islam (OnexusDev)"
+msgstr ""
+
+#. Author URI of the plugin
+#: onexus-turnstile-security.php:10
+msgid "https://onexusdev.xyz/"
+msgstr ""
+
+#: includes/class-admin.php:32
+msgid "General"
+msgstr ""
+
+#: includes/class-admin.php:33
+msgid "Forms"
+msgstr ""
+
+#: includes/class-admin.php:34
+msgid "Security"
+msgstr ""
+
+#: includes/class-admin.php:35
+msgid "Advanced"
+msgstr ""
+
+#: includes/class-admin.php:36
+msgid "Log"
+msgstr ""
+
+#: includes/class-admin.php:37
+msgid "Tools"
+msgstr ""
+
+#: includes/class-admin.php:38
+msgid "Setup wizard"
+msgstr ""
+
+#: includes/class-admin.php:47
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin.php:55
+msgid "Onexus Turnstile is not protecting your site yet."
+msgstr ""
+
+#: includes/class-admin.php:57
+msgid "Run the setup wizard"
+msgstr ""
+
+#: includes/class-admin.php:79
+msgid "Set in wp-config.php"
+msgstr ""
+
+#: includes/class-admin.php:139
+msgid "Done."
+msgstr ""
+
+#: includes/class-admin.php:139
+msgid "That file could not be imported."
+msgstr ""
+
+#: includes/class-admin.php:150
+msgid "Note the custom login address before saving. To recover, add define( 'ONEXUS_TURNSTILE_DISABLE', true ); to wp-config.php."
+msgstr ""
+
+#: includes/class-admin.php:178
+msgid "Test your keys"
+msgstr ""
+
+#: includes/class-admin.php:180
+msgid "Test keys"
+msgstr ""
+
+#: includes/class-admin.php:209
+msgid "Wait for the widget to finish, then try again. A widget error means the site key or domain is wrong."
+msgstr ""
+
+#: includes/class-admin.php:220
+msgid "Both keys work."
+msgstr ""
+
+#: includes/class-admin.php:226
+msgid "1. Create a widget in Cloudflare and paste its keys"
+msgstr ""
+
+#: includes/class-admin.php:230
+msgid "2. Choose what to protect"
+msgstr ""
+
+#: includes/class-admin.php:232
+msgid "Save and continue"
+msgstr ""
+
+#: includes/class-admin.php:234
+msgid "3. Test before you log out"
+msgstr ""
+
+#: includes/class-admin.php:238
+msgid "Save your keys first."
+msgstr ""
+
+#. translators: 1: passed count, 2: blocked count
+#: includes/class-admin.php:245
+#, php-format
+msgid "Last 30 days: %1$d passed, %2$d blocked."
+msgstr ""
+
+#: includes/class-admin.php:246
+msgid "Export CSV"
+msgstr ""
+
+#: includes/class-admin.php:246
+msgid "Clear log"
+msgstr ""
+
+#: includes/class-admin.php:251
+msgid "Time (UTC)"
+msgstr ""
+
+#: includes/class-admin.php:251
+msgid "Form"
+msgstr ""
+
+#: includes/class-admin.php:251
+msgid "Reason"
+msgstr ""
+
+#: includes/class-admin.php:259
+msgid "Export settings"
+msgstr ""
+
+#: includes/class-admin.php:259
+msgid "The secret key is not included."
+msgstr ""
+
+#: includes/class-admin.php:261
+msgid "Download JSON"
+msgstr ""
+
+#: includes/class-admin.php:262
+msgid "Import settings"
+msgstr ""
+
+#: includes/class-admin.php:265
+msgid "Import"
+msgstr ""
+
+#: includes/class-admin.php:272
+msgid "Developer Contact"
+msgstr ""
+
+#: includes/class-admin.php:382
+msgid "Passed"
+msgstr ""
+
+#: includes/class-admin.php:382
+msgid "Blocked"
+msgstr ""
+
+#: includes/class-admin.php:383
+msgid "Today"
+msgstr ""
+
+#: includes/class-admin.php:383
+msgid "7 days"
+msgstr ""
+
+#: includes/class-admin.php:383
+msgid "30 days"
+msgstr ""
+
+#: includes/class-admin.php:387
+msgid "View log"
+msgstr ""
+
+#: includes/class-admin.php:395
+msgid "These keys apply to every site that has no keys of its own."
+msgstr ""
+
+#: includes/class-security.php:61
+msgid "Too many failed logins. Please try again later."
+msgstr ""
+
+#: includes/class-security.php:86
+msgid "Disposable email addresses are not allowed."
+msgstr ""
+
+#. translators: %s: site name
+#: includes/class-security.php:119
+#, php-format
+msgid "New login to your account on %s"
+msgstr ""
+
+#. translators: 1: username, 2: IP address
+#: includes/class-security.php:121
+#, php-format
+msgid "The account %1$s was just used to log in from a new IP address: %2$s. If this was not you, change your password now."
+msgstr ""
+
+#: includes/class-security.php:163
+msgid "Page not found."
+msgstr ""
+
+#: includes/class-settings.php:9
+msgid "WordPress login"
+msgstr ""
+
+#: includes/class-settings.php:10
+msgid "WordPress registration"
+msgstr ""
+
+#: includes/class-settings.php:11
+msgid "WordPress lost password"
+msgstr ""
+
+#: includes/class-settings.php:12
+msgid "Comments"
+msgstr ""
+
+#: includes/class-settings.php:13
+msgid "WooCommerce login"
+msgstr ""
+
+#: includes/class-settings.php:14
+msgid "WooCommerce registration"
+msgstr ""
+
+#: includes/class-settings.php:15
+msgid "WooCommerce lost password"
+msgstr ""
+
+#: includes/class-settings.php:16
+msgid "WooCommerce classic checkout"
+msgstr ""
+
+#: includes/class-settings.php:17
+msgid "WooCommerce block checkout"
+msgstr ""
+
+#: includes/class-settings.php:19
+msgid "Elementor Pro forms"
+msgstr ""
+
+#: includes/class-settings.php:24
+msgid "bbPress topics and replies"
+msgstr ""
+
+#: includes/class-settings.php:25
+msgid "BuddyPress registration"
+msgstr ""
+
+#: includes/class-settings.php:26
+msgid "Ultimate Member login, registration and password reset"
+msgstr ""
+
+#: includes/class-settings.php:33
+msgid "Site Key"
+msgstr ""
+
+#: includes/class-settings.php:34
+msgid "Secret Key"
+msgstr ""
+
+#: includes/class-settings.php:35
+msgid "Theme"
+msgstr ""
+
+#: includes/class-settings.php:36
+msgid "Size"
+msgstr ""
+
+#: includes/class-settings.php:37
+msgid "Appearance"
+msgstr ""
+
+#: includes/class-settings.php:37
+msgid "Always visible"
+msgstr ""
+
+#: includes/class-settings.php:37
+msgid "Only when needed"
+msgstr ""
+
+#: includes/class-settings.php:38
+msgid "Widget language"
+msgstr ""
+
+#: includes/class-settings.php:39
+msgid "Error message"
+msgstr ""
+
+#: includes/class-settings.php:40
+msgid "Protect these forms"
+msgstr ""
+
+#: includes/class-settings.php:41
+msgid "Skip the comment check for logged-in users"
+msgstr ""
+
+#: includes/class-settings.php:42
+msgid "Honeypot field"
+msgstr ""
+
+#: includes/class-settings.php:43
+msgid "Allow submissions if Cloudflare cannot be reached (less secure)"
+msgstr ""
+
+#: includes/class-settings.php:44
+msgid "This site is behind the Cloudflare proxy (trust its visitor IP and country headers)"
+msgstr ""
+
+#: includes/class-settings.php:45
+msgid "Failed logins before lockout (0 = off)"
+msgstr ""
+
+#: includes/class-settings.php:46
+msgid "Lockout minutes"
+msgstr ""
+
+#: includes/class-settings.php:47
+msgid "Whitelisted IPs or CIDR ranges (one per line)"
+msgstr ""
+
+#: includes/class-settings.php:48
+msgid "Blocked IPs or CIDR ranges (one per line)"
+msgstr ""
+
+#: includes/class-settings.php:49
+msgid "Blocked country codes, e.g. XX,YY (needs Cloudflare proxy)"
+msgstr ""
+
+#: includes/class-settings.php:50
+msgid "Logged-in roles that skip the check"
+msgstr ""
+
+#: includes/class-settings.php:51
+msgid "Block disposable email addresses at registration"
+msgstr ""
+
+#: includes/class-settings.php:52
+msgid "Extra blocked email domains (one per line)"
+msgstr ""
+
+#: includes/class-settings.php:53
+msgid "Email the user after a login from a new IP"
+msgstr ""
+
+#: includes/class-settings.php:54
+msgid "Custom login URL slug (empty = off)"
+msgstr ""
+
+#: includes/class-settings.php:55
+msgid "Disable XML-RPC"
+msgstr ""
+
+#: includes/class-settings.php:56
+msgid "Hide the REST user list from visitors"
+msgstr ""
+
+#: includes/class-settings.php:57
+msgid "Keep a log of blocked requests"
+msgstr ""
+
+#: includes/class-settings.php:58
+msgid "Delete log entries after (days)"
+msgstr ""
+
+#: includes/class-turnstile.php:37
+msgid "Please complete the security check and try again."
+msgstr ""
+
+#: includes/class-turnstile.php:110
+msgid "Please enable JavaScript to pass the security check."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Protected"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Setup needed"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Protection status"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "No blocked requests yet."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Show or hide the key"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Version %s"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Open Cloudflare Turnstile"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Blocked requests"
+msgstr ""

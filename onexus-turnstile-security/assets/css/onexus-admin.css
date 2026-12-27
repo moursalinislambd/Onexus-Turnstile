@@ -1,0 +1,270 @@
+/* Onexus Turnstile: admin screens and dashboard widget. */
+.onexus-admin {
+	--ox-ink: #0f172a;
+	--ox-text: #334155;
+	--ox-muted: #64748b;
+	--ox-line: #e2e8f0;
+	--ox-soft: #f8fafc;
+	--ox-card: #fff;
+	--ox-accent: #f6821f;
+	--ox-accent-dark: #d96a0b;
+	--ox-accent-soft: #fff4e8;
+	--ox-ok: #15803d;
+	--ox-ok-soft: #e8f7ee;
+	--ox-bad: #b91c1c;
+	--ox-bad-soft: #fdecec;
+	--ox-warn: #a16207;
+	--ox-warn-soft: #fef6dc;
+	--ox-radius: 12px;
+	color: var(--ox-text);
+	font-size: 14px;
+	line-height: 1.5;
+}
+.onexus-admin.wrap { max-width: 1240px; margin-top: 20px; }
+.onexus-admin *, .onexus-admin *::before, .onexus-admin *::after { box-sizing: border-box; }
+.onexus-admin p { margin: 0; font-size: inherit; }
+.onexus-admin a { color: var(--ox-accent-dark); }
+.onexus-admin a:focus-visible,
+.onexus-admin button:focus-visible { outline: 2px solid var(--ox-accent); outline-offset: 2px; box-shadow: none; }
+
+/* Header */
+.ox-header {
+	display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+	padding: 22px 26px;
+	border-radius: var(--ox-radius) var(--ox-radius) 0 0;
+	background: linear-gradient(120deg, #0b1220 0%, #16223b 60%, #22304f 100%);
+	color: #fff;
+}
+.ox-brand { display: flex; align-items: center; gap: 16px; min-width: 0; }
+.ox-brand__mark {
+	flex: none; display: grid; place-items: center; width: 48px; height: 48px;
+	border-radius: 12px; background: var(--ox-accent); color: #fff;
+	box-shadow: 0 6px 18px rgba(246, 130, 31, .35);
+}
+.onexus-admin .ox-brand__name { font-size: 20px; font-weight: 600; letter-spacing: -.01em; color: #fff; line-height: 1.3; }
+.onexus-admin .ox-brand__text { margin-top: 2px; max-width: 620px; font-size: 13px; color: #b6c2d6; }
+.ox-header__meta { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.ox-chip {
+	padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 500;
+	color: #cbd5e1; background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .14);
+}
+
+/* Pills and tags */
+.ox-pill {
+	display: inline-flex; align-items: center; gap: 7px;
+	padding: 5px 12px; border-radius: 999px; font-size: 12.5px; font-weight: 600; line-height: 1.4;
+}
+.ox-pill__dot { width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+.ox-pill--ok { color: var(--ox-ok); background: var(--ox-ok-soft); }
+.ox-pill--warn { color: var(--ox-warn); background: var(--ox-warn-soft); }
+.ox-pill--muted { color: var(--ox-muted); background: var(--ox-soft); border: 1px solid var(--ox-line); font-weight: 500; }
+.ox-pill .dashicons { width: 16px; height: 16px; font-size: 16px; }
+.ox-tag {
+	display: inline-block; padding: 2px 9px; border-radius: 6px; font-size: 12px; font-weight: 500;
+	color: var(--ox-text); background: #eef2f7;
+}
+.ox-tag--bad { color: var(--ox-bad); background: var(--ox-bad-soft); }
+
+/* Tabs */
+.ox-tabs {
+	display: flex; gap: 2px; padding: 0 14px; overflow-x: auto;
+	background: var(--ox-card); border: 1px solid var(--ox-line); border-top: 0;
+	border-radius: 0 0 var(--ox-radius) var(--ox-radius);
+}
+.onexus-admin .ox-tab {
+	display: inline-flex; align-items: center; gap: 7px; flex: none;
+	padding: 14px 14px 12px; border-bottom: 2px solid transparent;
+	font-size: 13.5px; font-weight: 500; color: var(--ox-muted); text-decoration: none; white-space: nowrap;
+	transition: color .15s, border-color .15s;
+}
+.ox-tab .dashicons { width: 18px; height: 18px; font-size: 18px; }
+.onexus-admin .ox-tab:hover { color: var(--ox-ink); }
+.onexus-admin .ox-tab.is-active { color: var(--ox-ink); border-bottom-color: var(--ox-accent); font-weight: 600; }
+.onexus-admin .ox-tab.is-active .dashicons { color: var(--ox-accent); }
+.onexus-admin .wp-header-end { margin: 0; }
+.onexus-admin .notice { margin: 16px 0 0; border-radius: 8px; box-shadow: none; border-top: 1px solid var(--ox-line); border-bottom: 1px solid var(--ox-line); border-inline-end: 1px solid var(--ox-line); }
+.onexus-admin .notice p { margin: .6em 0; }
+
+/* Layout */
+.ox-layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 20px; align-items: start; margin-top: 20px; }
+.ox-main, .ox-side, .ox-stack { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; min-width: 0; }
+.ox-main > .notice { margin: 0; }
+.ox-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+
+/* Cards */
+.ox-card {
+	background: var(--ox-card); border: 1px solid var(--ox-line); border-radius: var(--ox-radius);
+	box-shadow: 0 1px 2px rgba(15, 23, 42, .04); min-width: 0;
+}
+.ox-card__head { display: flex; align-items: flex-start; gap: 12px; padding: 18px 22px; }
+.ox-card > .ox-card__head, .ox-card__bar { border-bottom: 1px solid var(--ox-line); }
+.ox-card__bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-inline-end: 22px; }
+.ox-card__icon.dashicons {
+	flex: none; display: grid; place-items: center; width: 34px; height: 34px; font-size: 18px;
+	border-radius: 9px; color: var(--ox-accent-dark); background: var(--ox-accent-soft);
+}
+.onexus-admin .ox-card__head h2 { margin: 0; padding: 0; font-size: 15px; font-weight: 600; line-height: 34px; color: var(--ox-ink); }
+.onexus-admin .ox-card__head p { margin-top: -4px; padding-bottom: 4px; font-size: 13px; color: var(--ox-muted); }
+.ox-card__body { padding: 20px 22px; }
+.ox-card__body + .ox-fields { border-top: 1px solid var(--ox-line); }
+.ox-card__foot {
+	display: flex; justify-content: flex-end; gap: 10px; padding: 14px 22px;
+	background: var(--ox-soft); border-top: 1px solid var(--ox-line);
+	border-radius: 0 0 var(--ox-radius) var(--ox-radius);
+}
+.onexus-admin .ox-card__link { margin-top: 14px; font-weight: 500; }
+.onexus-admin .ox-card__link a { text-decoration: none; }
+.ox-card--side .ox-card__head { padding: 16px 18px; }
+.ox-card--side .ox-card__body { padding: 16px 18px; }
+
+/* Fields */
+.ox-field {
+	display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 8px 24px; align-items: center;
+	padding: 16px 22px; border-bottom: 1px solid var(--ox-line);
+}
+.ox-fields > .ox-field:last-child { border-bottom: 0; }
+.ox-field--switch { grid-template-columns: minmax(0, 1fr) auto; }
+.ox-field--stack { grid-template-columns: minmax(0, 1fr); }
+.ox-field__label, .ox-field__label label { font-weight: 500; color: var(--ox-ink); font-size: 13.5px; }
+.onexus-admin input[type="text"],
+.onexus-admin input[type="password"],
+.onexus-admin input[type="number"],
+.onexus-admin select,
+.onexus-admin textarea {
+	width: 100%; max-width: 440px; min-height: 38px; margin: 0; padding: 6px 12px;
+	border: 1px solid #cbd5e1; border-radius: 8px; background-color: #fff; color: var(--ox-ink);
+	font-size: 14px; line-height: 1.4; box-shadow: none;
+	transition: border-color .15s, box-shadow .15s;
+}
+.onexus-admin input[type="number"] { max-width: 140px; }
+.onexus-admin select { max-width: 260px; padding-inline-end: 28px; }
+.onexus-admin textarea { max-width: none; min-height: 96px; padding: 10px 12px; font-size: 13px; }
+.onexus-admin input[type="text"]:focus,
+.onexus-admin input[type="password"]:focus,
+.onexus-admin input[type="number"]:focus,
+.onexus-admin select:focus,
+.onexus-admin textarea:focus { border-color: var(--ox-accent); box-shadow: 0 0 0 3px rgba(246, 130, 31, .18); outline: 0; }
+
+.ox-secret { position: relative; display: block; max-width: 440px; }
+.onexus-admin .ox-secret input { padding-inline-end: 42px; }
+.ox-reveal {
+	position: absolute; inset-block: 1px; inset-inline-end: 1px; width: 38px; padding: 0;
+	display: grid; place-items: center; border: 0; border-radius: 7px; background: none;
+	color: var(--ox-muted); cursor: pointer;
+}
+.ox-reveal:hover { color: var(--ox-ink); }
+
+/* Switch */
+.ox-switch { position: relative; display: inline-block; width: 44px; height: 24px; flex: none; }
+.onexus-admin .ox-switch input[type="checkbox"] {
+	position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer;
+}
+.ox-switch__track { position: absolute; inset: 0; border-radius: 999px; background: #cbd5e1; transition: background .18s; }
+.ox-switch__track::after {
+	content: ""; position: absolute; top: 3px; inset-inline-start: 3px; width: 18px; height: 18px;
+	border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgba(15, 23, 42, .3); transition: transform .18s;
+}
+.ox-switch input:checked ~ .ox-switch__track { background: var(--ox-accent); }
+.ox-switch input:checked ~ .ox-switch__track::after { transform: translateX(20px); }
+[dir="rtl"] .ox-switch input:checked ~ .ox-switch__track::after { transform: translateX(-20px); }
+.ox-switch input:focus-visible ~ .ox-switch__track { box-shadow: 0 0 0 3px rgba(246, 130, 31, .3); }
+
+/* Choice lists */
+.ox-choices { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
+.ox-choice {
+	display: flex; align-items: center; gap: 10px; padding: 10px 12px;
+	border: 1px solid var(--ox-line); border-radius: 9px; background: #fff; cursor: pointer;
+	font-size: 13.5px; color: var(--ox-text); transition: border-color .15s, background .15s;
+}
+.ox-choice:hover { border-color: #cbd5e1; background: var(--ox-soft); }
+.ox-choice:has(input:checked) { border-color: var(--ox-accent); background: var(--ox-accent-soft); color: var(--ox-ink); }
+.onexus-admin .ox-choice input[type="checkbox"] { flex: none; margin: 0; border-color: #94a3b8; border-radius: 4px; box-shadow: none; }
+.onexus-admin .ox-choice input[type="checkbox"]:checked { border-color: var(--ox-accent); background: var(--ox-accent); }
+.onexus-admin .ox-choice input[type="checkbox"]:checked::before { filter: brightness(0) invert(1); }
+.onexus-admin .ox-choice input[type="checkbox"]:focus { border-color: var(--ox-accent); box-shadow: 0 0 0 3px rgba(246, 130, 31, .25); }
+
+/* Buttons */
+.onexus-admin .button {
+	display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 16px;
+	border-radius: 8px; border-color: #cbd5e1; background: #fff; color: var(--ox-ink);
+	font-size: 13.5px; font-weight: 500; line-height: 34px; box-shadow: none;
+}
+.onexus-admin .button:hover { border-color: #94a3b8; background: var(--ox-soft); color: var(--ox-ink); }
+.onexus-admin .button:focus { border-color: var(--ox-accent); box-shadow: 0 0 0 3px rgba(246, 130, 31, .25); color: var(--ox-ink); }
+.onexus-admin .button .dashicons { width: 16px; height: 16px; margin: 0; font-size: 16px; line-height: 1; vertical-align: middle; }
+.onexus-admin .button-primary { border-color: var(--ox-ink); background: var(--ox-ink); color: #fff; }
+.onexus-admin .button-primary:hover,
+.onexus-admin .button-primary:focus { border-color: #1e293b; background: #1e293b; color: #fff; }
+.onexus-admin .button.ox-danger { color: var(--ox-bad); }
+.onexus-admin .button.ox-danger:hover { border-color: var(--ox-bad); background: var(--ox-bad-soft); color: var(--ox-bad); }
+.ox-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.ox-actions form { margin: 0; }
+.onexus-admin p.ox-actions { margin-top: 14px; }
+.ox-result { font-size: 13.5px; font-weight: 500; }
+.ox-result.is-ok { color: var(--ox-ok); }
+.ox-result.is-bad { color: var(--ox-bad); }
+.onexus-admin .ox-file {
+	display: block; width: 100%; margin-bottom: 14px; padding: 14px;
+	border: 1px dashed #cbd5e1; border-radius: 9px; background: var(--ox-soft); font-size: 13px;
+}
+#onexus-tester .onexus-turnstile { margin: 0; }
+
+/* Statistics */
+.ox-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.ox-stat { padding: 16px 18px; border: 1px solid var(--ox-line); border-radius: var(--ox-radius); background: var(--ox-card); }
+.onexus-admin .ox-stat__label { font-size: 12px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--ox-muted); }
+.ox-stat__row { display: flex; gap: 28px; margin-top: 8px; }
+.ox-stat__num { display: block; font-size: 26px; font-weight: 600; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.ox-stat__num--ok { color: var(--ox-ok); }
+.ox-stat__num--bad { color: var(--ox-bad); }
+.ox-stat__cap { font-size: 12.5px; color: var(--ox-muted); }
+.ox-card--side .ox-stat { margin-top: 14px; padding: 14px; background: var(--ox-soft); border-radius: 10px; }
+
+/* Log table */
+.ox-table-wrap { overflow-x: auto; }
+.ox-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.ox-table th {
+	padding: 11px 22px; text-align: start; font-size: 12px; font-weight: 600; letter-spacing: .04em;
+	text-transform: uppercase; color: var(--ox-muted); background: var(--ox-soft); border-bottom: 1px solid var(--ox-line);
+}
+.ox-table td { padding: 12px 22px; border-bottom: 1px solid var(--ox-line); color: var(--ox-text); white-space: nowrap; }
+.ox-table tbody tr:last-child td { border-bottom: 0; }
+.ox-table tbody tr:hover td { background: var(--ox-soft); }
+.onexus-admin .ox-table code { padding: 0; background: none; font-size: 13px; color: var(--ox-ink); }
+.onexus-admin .ox-empty { display: flex; align-items: center; gap: 8px; color: var(--ox-muted); }
+.ox-empty .dashicons { color: var(--ox-ok); }
+
+/* Contact */
+.onexus-admin .ox-links { margin: 0; padding: 8px; list-style: none; }
+.onexus-admin .ox-links li { margin: 0; }
+.onexus-admin .ox-links a {
+	display: flex; align-items: center; gap: 10px; padding: 9px 10px; border-radius: 8px;
+	color: var(--ox-text); text-decoration: none; font-size: 13.5px; overflow-wrap: anywhere;
+}
+.onexus-admin .ox-links a:hover { background: var(--ox-soft); color: var(--ox-ink); }
+.ox-links .dashicons { flex: none; width: 18px; height: 18px; font-size: 18px; color: var(--ox-accent-dark); }
+
+/* Dashboard widget */
+.onexus-dash .ox-stats { gap: 10px; }
+.onexus-dash .ox-stat { padding: 12px; }
+.onexus-dash .ox-stat__row { gap: 14px; }
+.onexus-dash .ox-stat__num { font-size: 20px; }
+
+@media (max-width: 1100px) {
+	.ox-layout { grid-template-columns: minmax(0, 1fr); }
+	.ox-side { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); align-items: start; }
+}
+@media (max-width: 782px) {
+	.ox-header { padding: 18px; }
+	.onexus-admin .ox-brand__text { display: none; }
+	.ox-field { grid-template-columns: minmax(0, 1fr); padding: 14px 18px; }
+	.ox-field--switch { grid-template-columns: minmax(0, 1fr) auto; }
+	.ox-card__head, .ox-card__body, .ox-card__foot { padding-inline: 18px; }
+	.ox-card__bar { padding: 0; }
+	.ox-card__bar .ox-actions { padding: 0 18px 16px; }
+	.ox-stats { grid-template-columns: minmax(0, 1fr); }
+	.ox-table th, .ox-table td { padding-inline: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+	.onexus-admin * { transition: none !important; }
+}

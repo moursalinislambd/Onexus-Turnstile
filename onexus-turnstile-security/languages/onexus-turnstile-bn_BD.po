@@ -1,0 +1,301 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: bn_BD\n"
+
+msgid "Cloudflare Turnstile protection and login security for WordPress and popular form plugins."
+msgstr "WordPress ও জনপ্রিয় ফর্ম প্লাগিনের জন্য Cloudflare Turnstile সুরক্ষা ও লগইন নিরাপত্তা।"
+
+msgid "General"
+msgstr "সাধারণ"
+
+msgid "Forms"
+msgstr "ফর্ম"
+
+msgid "Security"
+msgstr "নিরাপত্তা"
+
+msgid "Advanced"
+msgstr "অ্যাডভান্সড"
+
+msgid "Log"
+msgstr "লগ"
+
+msgid "Tools"
+msgstr "টুলস"
+
+msgid "Setup wizard"
+msgstr "সেটআপ উইজার্ড"
+
+msgid "Settings"
+msgstr "সেটিংস"
+
+msgid "Onexus Turnstile is not protecting your site yet."
+msgstr "Onexus Turnstile এখনো আপনার সাইট সুরক্ষা দিচ্ছে না।"
+
+msgid "Run the setup wizard"
+msgstr "সেটআপ উইজার্ড চালান"
+
+msgid "Set in wp-config.php"
+msgstr "wp-config.php-তে সেট করা আছে"
+
+msgid "Done."
+msgstr "সম্পন্ন।"
+
+msgid "That file could not be imported."
+msgstr "ফাইলটি ইমপোর্ট করা যায়নি।"
+
+msgid "Note the custom login address before saving. To recover, add define( 'ONEXUS_TURNSTILE_DISABLE', true ); to wp-config.php."
+msgstr "সেভ করার আগে কাস্টম লগইন ঠিকানাটি লিখে রাখুন। আটকে গেলে wp-config.php-তে define( 'ONEXUS_TURNSTILE_DISABLE', true ); যোগ করুন।"
+
+msgid "Test your keys"
+msgstr "আপনার key পরীক্ষা করুন"
+
+msgid "Test keys"
+msgstr "Key পরীক্ষা"
+
+msgid "Wait for the widget to finish, then try again. A widget error means the site key or domain is wrong."
+msgstr "উইজেট শেষ হওয়া পর্যন্ত অপেক্ষা করে আবার চেষ্টা করুন। উইজেটে error দেখালে site key বা ডোমেইন ভুল।"
+
+msgid "Both keys work."
+msgstr "দুটি key-ই কাজ করছে।"
+
+msgid "1. Create a widget in Cloudflare and paste its keys"
+msgstr "১. Cloudflare-এ উইজেট তৈরি করে key দুটি বসান"
+
+msgid "2. Choose what to protect"
+msgstr "২. কী কী সুরক্ষিত হবে বাছুন"
+
+msgid "Save and continue"
+msgstr "সেভ করে এগিয়ে যান"
+
+msgid "3. Test before you log out"
+msgstr "৩. লগআউটের আগে পরীক্ষা করুন"
+
+msgid "Save your keys first."
+msgstr "আগে key সেভ করুন।"
+
+msgid "Last 30 days: %1$d passed, %2$d blocked."
+msgstr "গত ৩০ দিনে: %1$d টি পাস, %2$d টি ব্লক।"
+
+msgid "Export CSV"
+msgstr "CSV এক্সপোর্ট"
+
+msgid "Clear log"
+msgstr "লগ মুছুন"
+
+msgid "Time (UTC)"
+msgstr "সময় (UTC)"
+
+msgid "Form"
+msgstr "ফর্ম"
+
+msgid "Reason"
+msgstr "কারণ"
+
+msgid "Export settings"
+msgstr "সেটিংস এক্সপোর্ট"
+
+msgid "The secret key is not included."
+msgstr "Secret key এতে থাকে না।"
+
+msgid "Download JSON"
+msgstr "JSON ডাউনলোড"
+
+msgid "Import settings"
+msgstr "সেটিংস ইমপোর্ট"
+
+msgid "Import"
+msgstr "ইমপোর্ট"
+
+msgid "Developer Contact"
+msgstr "ডেভেলপারের সাথে যোগাযোগ"
+
+msgid "Passed"
+msgstr "পাস"
+
+msgid "Blocked"
+msgstr "ব্লক"
+
+msgid "Today"
+msgstr "আজ"
+
+msgid "7 days"
+msgstr "৭ দিন"
+
+msgid "30 days"
+msgstr "৩০ দিন"
+
+msgid "View log"
+msgstr "লগ দেখুন"
+
+msgid "These keys apply to every site that has no keys of its own."
+msgstr "যেসব সাইটের নিজস্ব key নেই, সেগুলোতে এই key ব্যবহার হবে।"
+
+msgid "Too many failed logins. Please try again later."
+msgstr "অনেকবার ভুল লগইন হয়েছে। কিছুক্ষণ পরে চেষ্টা করুন।"
+
+msgid "Disposable email addresses are not allowed."
+msgstr "অস্থায়ী ইমেইল ঠিকানা ব্যবহার করা যাবে না।"
+
+msgid "New login to your account on %s"
+msgstr "%s-এ আপনার অ্যাকাউন্টে নতুন লগইন"
+
+msgid "The account %1$s was just used to log in from a new IP address: %2$s. If this was not you, change your password now."
+msgstr "%1$s অ্যাকাউন্টে নতুন IP ঠিকানা থেকে লগইন হয়েছে: %2$s। আপনি না হলে এখনই পাসওয়ার্ড পরিবর্তন করুন।"
+
+msgid "Page not found."
+msgstr "পেজটি পাওয়া যায়নি।"
+
+msgid "WordPress login"
+msgstr "WordPress লগইন"
+
+msgid "WordPress registration"
+msgstr "WordPress রেজিস্ট্রেশন"
+
+msgid "WordPress lost password"
+msgstr "WordPress পাসওয়ার্ড রিসেট"
+
+msgid "Comments"
+msgstr "কমেন্ট"
+
+msgid "WooCommerce login"
+msgstr "WooCommerce লগইন"
+
+msgid "WooCommerce registration"
+msgstr "WooCommerce রেজিস্ট্রেশন"
+
+msgid "WooCommerce lost password"
+msgstr "WooCommerce পাসওয়ার্ড রিসেট"
+
+msgid "WooCommerce classic checkout"
+msgstr "WooCommerce ক্লাসিক চেকআউট"
+
+msgid "WooCommerce block checkout"
+msgstr "WooCommerce ব্লক চেকআউট"
+
+msgid "Elementor Pro forms"
+msgstr "Elementor Pro ফর্ম"
+
+msgid "bbPress topics and replies"
+msgstr "bbPress টপিক ও রিপ্লাই"
+
+msgid "BuddyPress registration"
+msgstr "BuddyPress রেজিস্ট্রেশন"
+
+msgid "Ultimate Member login, registration and password reset"
+msgstr "Ultimate Member লগইন, রেজিস্ট্রেশন ও পাসওয়ার্ড রিসেট"
+
+msgid "Site Key"
+msgstr "Site Key"
+
+msgid "Secret Key"
+msgstr "Secret Key"
+
+msgid "Theme"
+msgstr "থিম"
+
+msgid "Size"
+msgstr "আকার"
+
+msgid "Appearance"
+msgstr "প্রদর্শন"
+
+msgid "Always visible"
+msgstr "সবসময় দেখাবে"
+
+msgid "Only when needed"
+msgstr "শুধু প্রয়োজন হলে"
+
+msgid "Widget language"
+msgstr "উইজেটের ভাষা"
+
+msgid "Error message"
+msgstr "Error বার্তা"
+
+msgid "Protect these forms"
+msgstr "এই ফর্মগুলো সুরক্ষিত করুন"
+
+msgid "Skip the comment check for logged-in users"
+msgstr "লগইন করা ইউজারের কমেন্ট যাচাই করবে না"
+
+msgid "Honeypot field"
+msgstr "Honeypot ফিল্ড"
+
+msgid "Allow submissions if Cloudflare cannot be reached (less secure)"
+msgstr "Cloudflare-এ সংযোগ না হলে সাবমিট করতে দিন (কম নিরাপদ)"
+
+msgid "This site is behind the Cloudflare proxy (trust its visitor IP and country headers)"
+msgstr "সাইটটি Cloudflare proxy-র পেছনে (এর IP ও দেশের হেডার বিশ্বাস করুন)"
+
+msgid "Failed logins before lockout (0 = off)"
+msgstr "কতবার ভুল লগইনে লক হবে (0 = বন্ধ)"
+
+msgid "Lockout minutes"
+msgstr "কত মিনিট লক থাকবে"
+
+msgid "Whitelisted IPs or CIDR ranges (one per line)"
+msgstr "Whitelist IP বা CIDR (প্রতি লাইনে একটি)"
+
+msgid "Blocked IPs or CIDR ranges (one per line)"
+msgstr "ব্লক করা IP বা CIDR (প্রতি লাইনে একটি)"
+
+msgid "Blocked country codes, e.g. XX,YY (needs Cloudflare proxy)"
+msgstr "ব্লক করা দেশের কোড, যেমন XX,YY (Cloudflare proxy লাগবে)"
+
+msgid "Logged-in roles that skip the check"
+msgstr "যেসব role যাচাই ছাড়া পার হবে"
+
+msgid "Block disposable email addresses at registration"
+msgstr "রেজিস্ট্রেশনে অস্থায়ী ইমেইল ব্লক করুন"
+
+msgid "Extra blocked email domains (one per line)"
+msgstr "আরও ব্লক করা ইমেইল ডোমেইন (প্রতি লাইনে একটি)"
+
+msgid "Email the user after a login from a new IP"
+msgstr "নতুন IP থেকে লগইন হলে ইউজারকে ইমেইল করুন"
+
+msgid "Custom login URL slug (empty = off)"
+msgstr "কাস্টম লগইন URL slug (খালি = বন্ধ)"
+
+msgid "Disable XML-RPC"
+msgstr "XML-RPC বন্ধ করুন"
+
+msgid "Hide the REST user list from visitors"
+msgstr "ভিজিটরদের থেকে REST ইউজার তালিকা লুকান"
+
+msgid "Keep a log of blocked requests"
+msgstr "ব্লক হওয়া অনুরোধের লগ রাখুন"
+
+msgid "Delete log entries after (days)"
+msgstr "কত দিন পর লগ মুছবে"
+
+msgid "Please complete the security check and try again."
+msgstr "নিরাপত্তা যাচাই সম্পন্ন করে আবার চেষ্টা করুন।"
+
+msgid "Please enable JavaScript to pass the security check."
+msgstr "নিরাপত্তা যাচাইয়ের জন্য JavaScript চালু করুন।"
+
+msgid "Protected"
+msgstr "সুরক্ষিত"
+
+msgid "Setup needed"
+msgstr "সেটআপ প্রয়োজন"
+
+msgid "Protection status"
+msgstr "সুরক্ষার অবস্থা"
+
+msgid "No blocked requests yet."
+msgstr "এখনও কোনো অনুরোধ ব্লক হয়নি।"
+
+msgid "Show or hide the key"
+msgstr "কী দেখান বা লুকান"
+
+msgid "Version %s"
+msgstr "সংস্করণ %s"
+
+msgid "Open Cloudflare Turnstile"
+msgstr "Cloudflare Turnstile খুলুন"
+
+msgid "Blocked requests"
+msgstr "ব্লক হওয়া অনুরোধ"
