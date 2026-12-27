@@ -1,8 +1,13 @@
 <div align="center">
 
+<img src="https://i.ibb.co.com/Z1Y4Pfq7/onexus-turnstail.jpg" alt="Onexus Turnstile Banner" width="100%" />
+
+<br />
+<br />
+
 # Onexus Turnstile
 
-**Cloudflare Turnstile protection and login security for WordPress and popular form plugins.**
+**Enterprise-grade Cloudflare Turnstile protection and login security for WordPress, WooCommerce, and major form plugins.**
 
 [![Version](https://img.shields.io/badge/version-3.1.0-0A66C2?style=for-the-badge)](https://github.com/moursalinislambd/)
 [![WordPress](https://img.shields.io/badge/WordPress-6.0%2B-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://wordpress.org/)
@@ -11,7 +16,7 @@
 [![License](https://img.shields.io/badge/license-GPLv2%20or%20later-2EA043?style=for-the-badge)](https://www.gnu.org/licenses/gpl-2.0.html)
 [![i18n](https://img.shields.io/badge/i18n-bn__BD%20Included-006A4E?style=for-the-badge)](#features)
 
-[Description](#description) • [How It Works](#how-it-works) • [Features](#features) • [Installation](#installation) • [Developers](#developer-hooks) • [FAQ](#faq) • [Contact](#developer-contact)
+[Overview](#overview) &nbsp;•&nbsp; [Screenshots](#screenshots) &nbsp;•&nbsp; [Architecture](#how-it-works) &nbsp;•&nbsp; [Features](#features) &nbsp;•&nbsp; [Installation](#installation) &nbsp;•&nbsp; [Custom Forms](#custom-forms) &nbsp;•&nbsp; [License](#license)
 
 </div>
 
@@ -19,19 +24,20 @@
 
 ## Overview
 
-| Metadata | Details |
+| Specification | Details |
 | :--- | :--- |
 | **Plugin** | Onexus Turnstile |
 | **Version** | `3.1.0` |
-| **Requires WordPress** | `6.0` or later |
-| **Requires PHP** | `7.4` or later |
+| **WordPress Requirement** | `6.0` or later |
+| **PHP Requirement** | `7.4` or later |
 | **License** | GPLv2 or later |
 | **Author** | Moursalin Islam × OnexusDev |
 
-## Contents
+## Table of Contents
 
 - [Overview](#overview)
 - [Description](#description)
+- [Screenshots](#screenshots)
 - [How It Works](#how-it-works)
 - [Features](#features)
   - [Protected Forms](#protected-forms)
@@ -42,22 +48,69 @@
   - [Block Reasons](#block-reasons)
 - [Installation](#installation)
 - [Custom Forms](#custom-forms)
-- [WP-CLI](#wp-cli)
-- [Developer Hooks](#developer-hooks)
-- [Recovery](#recovery)
-- [External Services & Privacy](#external-services--privacy)
-- [FAQ](#faq)
-- [Release Notes](#release-notes)
-- [Developer Contact](#developer-contact)
 - [License](#license)
+
+---
 
 ## Description
 
-**Onexus Turnstile** integrates [Cloudflare Turnstile](https://www.cloudflare.com/turnstile/)—a privacy-friendly CAPTCHA alternative—across WordPress authentication, comment, e-commerce, and form workflows. Legitimate visitors typically pass frictionlessly, while automated bots and spam submissions are stopped before reaching your site.
+**Onexus Turnstile** integrates [Cloudflare Turnstile](https://www.cloudflare.com/turnstile/)—a privacy-first CAPTCHA alternative—across WordPress authentication, comment, e-commerce, and form workflows. Legitimate visitors pass silently without friction, while automated bots and spam submissions are stopped before they hit your database.
 
-Beyond Turnstile verification, it bundles practical login and perimeter hardening: failed-login lockouts, IP and CIDR rules, country blocking, honeypot protection, disposable email blocking, new-IP login alerts, custom login URLs, XML-RPC disabling, and REST API user enumeration protection. Built-in logs and a dashboard widget track passed vs. blocked traffic at a glance.
+Beyond Turnstile verification, it packs essential perimeter and login hardening: failed-login lockouts, IP and CIDR rules, country blocking, honeypot traps, disposable email filtering, new-IP login alerts, custom login URLs, XML-RPC disabling, and REST API user enumeration protection. Built-in audit logs and a dashboard widget give you clear visibility into passed and blocked traffic at a glance.
 
-All settings live under **Settings > Onexus Turnstile**, complete with a three-step setup wizard and a live key tester so you can verify credentials before logging out. The plugin is translation-ready and includes a **Bangla (`bn_BD`)** translation.
+All settings are organized under **Settings > Onexus Turnstile**, featuring a three-step setup wizard and a live key tester so you can verify credentials before logging out. The plugin is fully translation-ready and ships with **Bangla (`bn_BD`)** support.
+
+---
+
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://i.ibb.co.com/fGL18KNh/1.png" target="_blank">
+        <img src="https://i.ibb.co.com/fGL18KNh/1.png" alt="Onexus Turnstile Screen 1" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://i.ibb.co.com/bMFFCP7y/2.png" target="_blank">
+        <img src="https://i.ibb.co.com/bMFFCP7y/2.png" alt="Onexus Turnstile Screen 2" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://i.ibb.co.com/h1KPVmFk/3.png" target="_blank">
+        <img src="https://i.ibb.co.com/h1KPVmFk/3.png" alt="Onexus Turnstile Screen 3" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://i.ibb.co.com/V0s9cVzq/4.png" target="_blank">
+        <img src="https://i.ibb.co.com/V0s9cVzq/4.png" alt="Onexus Turnstile Screen 4" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://i.ibb.co.com/mZtPt3t/5.png" target="_blank">
+        <img src="https://i.ibb.co.com/mZtPt3t/5.png" alt="Onexus Turnstile Screen 5" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://i.ibb.co.com/1twgBSVx/6.png" target="_blank">
+        <img src="https://i.ibb.co.com/1twgBSVx/6.png" alt="Onexus Turnstile Screen 6" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://i.ibb.co.com/PzZ79xMx/7.png" target="_blank">
+        <img src="https://i.ibb.co.com/PzZ79xMx/7.png" alt="Onexus Turnstile Screen 7" width="85%" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
 
 ## How It Works
 
@@ -69,16 +122,20 @@ All settings live under **Settings > Onexus Turnstile**, complete with a three-s
 6. Passing submissions proceed normally; failed submissions are rejected with your configured error message and logged with a reason code.
 7. If Cloudflare is unreachable, submissions are blocked by default (with an optional fail-open toggle in Security settings if you explicitly prioritize availability).
 
+---
+
 ## Features
 
 ### Protected Forms
 
-- **WordPress Core:** Login, registration, and lost password
-- **Comments:** Comment forms (logged-in users can be skipped)
-- **WooCommerce:** Login, registration, lost password, classic checkout, and block checkout
-- **Form Builders:** Contact Form 7, Elementor Pro forms (automatic + **Onexus Turnstile** field), WPForms, Gravity Forms, Fluent Forms, and Forminator
-- **Communities & Membership:** bbPress topics/replies, BuddyPress registration, and Ultimate Member login/registration/password reset
-- **Custom Integrations:** Shortcode, Gutenberg/block support, and PHP verification helper
+| Category | Supported Integrations |
+| :--- | :--- |
+| **WordPress Core** | Login, registration, and lost password |
+| **Comments** | Comment forms (logged-in users can be skipped) |
+| **WooCommerce** | Login, registration, lost password, classic checkout, and block checkout |
+| **Form Builders** | Contact Form 7, Elementor Pro forms (automatic + **Onexus Turnstile** field), WPForms, Gravity Forms, Fluent Forms, and Forminator |
+| **Communities & Membership** | bbPress topics/replies, BuddyPress registration, and Ultimate Member login/registration/password reset |
+| **Custom Integrations** | Shortcode, Gutenberg/block support, and PHP verification helper |
 
 ### Widget Options
 
@@ -86,11 +143,11 @@ All settings live under **Settings > Onexus Turnstile**, complete with a three-s
 - **Size:** `normal`, `flexible`, or `compact`
 - **Appearance:** Always visible, or interaction-only when required by Cloudflare
 - **Language:** `auto`, Bangla, English, or Arabic
-- **Messaging:** Customizable validation/error text
+- **Messaging:** Customizable validation and error text
 
 ### Security Hardening
 
-- Honeypot trap for simple automated bots
+- Honeypot trap for automated bot submissions
 - Configurable IP-based login lockout (failed attempt threshold + lockout duration)
 - IPv4/IPv6 CIDR allowlists and blocklists
 - Country blocking (requires Cloudflare proxy headers)
@@ -121,7 +178,7 @@ All settings live under **Settings > Onexus Turnstile**, complete with a three-s
 
 ### Block Reasons
 
-| Reason | Meaning |
+| Reason Code | Description |
 | :--- | :--- |
 | `blocked-ip` | Visitor IP matches a blocked IP or CIDR range. |
 | `blocked-country` | Visitor country matches the blocked country list. |
@@ -131,6 +188,8 @@ All settings live under **Settings > Onexus Turnstile**, complete with a three-s
 | `wrong-form` | Token belonged to a different form context. |
 | `unreachable` | Cloudflare's verification endpoint could not be reached. |
 
+---
+
 ## Installation
 
 1. In WordPress, navigate to **Plugins > Add New > Upload Plugin**, upload the plugin ZIP, and activate it.
@@ -139,9 +198,11 @@ All settings live under **Settings > Onexus Turnstile**, complete with a three-s
 4. Select the forms you want to protect and save changes.
 5. Run **Test your keys** before ending your session.
 
+---
+
 ## Custom Forms
 
-Embed the widget via shortcode or the **Onexus Turnstile** block:
+Embed the widget anywhere using the shortcode or the **Onexus Turnstile** Gutenberg block:
 
 ```text
 [onexus_turnstile form="name"]
